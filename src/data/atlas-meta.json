@@ -1,5 +1,1 @@
-{
-  "lastAtlasUpdateAt": "2026-08-03T22:16:00.000Z",
-  "updateNotes": "Atlas refresh enabled for weekly Saturday scans — companies.ts stays the source of truth; automation adds/fixes companies each week.",
-  "companiesChecked": 0
-}
+{"lastAtlasUpdateAt":"2026-12-05T09:30:00.000Z","updateNotes":"Dec 5 weekly atlas: +2 companies (Finni Health, Esri); Andromeda careersUrl → Ashby; notes refreshed for Alcon, Ōura, WHOOP, Amgen, Neptune, ClariMed, Meta. ~35 career boards checked (SmartRecruiters/Ashby/Greenhouse healthy; Workday mostly 429).","companiesChecked":35}
