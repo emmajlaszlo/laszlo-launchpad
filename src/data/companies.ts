@@ -52,7 +52,7 @@ export const seedCompanies: Company[] = [
     focus: 'Omnipod — insulin delivery UX / human factors',
     priority: 1,
     notes:
-      'Nov 14: Principal/Staff UXR still closed. UX Design Ops Manager + UX Designer (1–3 yrs, SD/Acton hybrid) listed on Workday URLs — confirm when WD is up.',
+      'Dec 19: Product Management Intern Jun–Aug 2027 (REQ-2026-18170, hybrid MA) — customer discovery / feedback synthesis; apply by ~Jan 31 2027. WD often 429 from scanners — open careers URL directly. Still watch for dedicated UXR/HF.',
   }),
   company({
     id: 'c-tandem',
@@ -165,7 +165,7 @@ export const seedCompanies: Company[] = [
     focus: 'Robotic surgery — human factors / UX research',
     priority: 1,
     notes:
-      'Nov 28: Learning Experience Research Intern 744000162406479 still open (Sunnyvale). Sr HFE + Manager HFE + HRI Design still live via SmartRecruiters.',
+      'Dec 19: LXR Intern + HF Design Engineer + Sr HFE still open via SmartRecruiters; NEW Senior Interaction Designer (da Vinci Multiport, posted ~Dec 18) — strong UX/HF networking into Sunnyvale.',
   }),
   company({
     id: 'c-medtronic',
@@ -289,7 +289,8 @@ export const seedCompanies: Company[] = [
     size: 'growth',
     focus: 'Cancer screening — patient & clinician UX',
     priority: 2,
-    notes: 'South SF. Screening journey research opportunities.',
+    notes:
+      'Dec 19: NEW Staff Product Manager, Freenome Digital Health (Greenhouse) — remote digital-health PM networking into cancer-screening product org.',
   }),
   company({
     id: 'c-mendaera',
@@ -556,7 +557,7 @@ export const seedCompanies: Company[] = [
     focus: 'Wearable healthspan — design research / HF',
     priority: 2,
     notes:
-      'Ashby board (not Lever). Dec 5: Associate Director Design Research gone; Staff PM Health + Sr PM Healthcare still listed. Boston HQ — keep watching design research reopen.',
+      'Ashby board. Dec 19: Staff PM Health CLOSED; Associate Director, Product Development Research still live. Boston HQ — watch design research reopen.',
   }),
   company({
     id: 'c-philips',
@@ -625,7 +626,7 @@ export const seedCompanies: Company[] = [
     focus: 'Combination products / drug delivery — human factors',
     priority: 1,
     notes:
-      'Thousand Oaks. Dec 5: Senior HFE R-260580 listed on careers.amgen.com (posted ~Nov 5; Master’s + 2 yrs). Workday CXS 429 from automation host — verify before apply. Prior R-253864 closed Oct 31.',
+      'Thousand Oaks. Dec 19: Senior HFE R-260580 careers mirror 404 — treat as closed. Watch Amgen HF alerts; Workday often 429 from scanners.',
   }),
   company({
     id: 'c-clarimed',
@@ -683,7 +684,7 @@ export const seedCompanies: Company[] = [
     focus: 'Wearable health — UXR / human factors research',
     priority: 1,
     notes:
-      'SF hybrid Greenhouse. Dec 5: NEW Senior Human Factors Researcher, 3D Anthropometry + Hardware Interaction Designer + Staff PD + Sr PM Women’s Health still live — strongest wearable HF hit this week.',
+      'SF hybrid Greenhouse. Dec 19: Sr HF Anthropometry + Hardware Interaction Designer CLOSED (GH 404). Staff PD / Sr PM Women’s Health and other product roles still appear — watch next HF wave.',
   }),
   company({
     id: 'c-quidelortho',
@@ -852,7 +853,7 @@ export const seedCompanies: Company[] = [
     focus: 'Med device HF consulting — usability research & testing',
     priority: 2,
     notes:
-      'Emergo by UL HFR&D. Dec 12: Human Factors Associate job 11545 still on official UL careers (~$75–95k, Concord MA / Chicago hybrid, Jan 2027 start — too early for May 2027 MSI). Built In mirrors flaky; prefer Oracle CX URL.',
+      'Emergo by UL HFR&D. Dec 19: Human Factors Associate job 11545 still on official Oracle CX (~$75–95k; Jan 2027 start conflicts with May 2027 MSI). Prefer official careers URL over aggregators.',
   }),
   company({
     id: 'c-meta',
@@ -888,7 +889,7 @@ export const seedCompanies: Company[] = [
     focus: 'GIS software — UX research internships (non-medtech bridge)',
     priority: 3,
     notes:
-      'Redlands. Dec 12: UXR Intern Summer 2027 still open (apps through Dec 31 2026 5pm PST) plus UX Design + Product Design internships on studentprogram board — apply this week if pursuing.',
+      'Dec 19: UXR + UX Design + Product Design Summer 2027 internships still open on studentprogram Greenhouse — UXR apps through Dec 31 2026 5pm PST (urgent).',
   }),
   company({
     id: 'c-matchgroup',
@@ -900,7 +901,7 @@ export const seedCompanies: Company[] = [
     focus: 'Consumer social — UX research internships',
     priority: 2,
     notes:
-      'Dec 12: Tinder User Experience Research Intern (Jun–Aug 2027, hybrid LA) accepts Master’s in progress OR recent graduate — strong May 2027 MSI eligibility vs return-to-school internships.',
+      'Dec 19: Tinder UXR Intern (Jun–Aug 2027, hybrid LA) still open — Master’s in progress OR recent graduate (best May 2027 MSI fit). NEW Product Design Intern LA also live on Lever.',
   }),
   company({
     id: 'c-abbvie',
@@ -912,7 +913,7 @@ export const seedCompanies: Company[] = [
     focus: 'Drug delivery / combination products — human factors CoE',
     priority: 2,
     notes:
-      'Dec 12: 2027 Human Factors Center of Excellence Intern (North Chicago hybrid) live on SmartRecruiters — Master’s HF track but expected grad Dec 2027–Jun 2028; May 2027 MSI likely ineligible, still a med-device HF signal.',
+      'Dec 19: 2027 HF Center of Excellence Intern (North Chicago hybrid) still on SmartRecruiters — Master’s HF; expected grad Dec 2027–Jun 2028; May 2027 MSI likely ineligible but strong med-device HF signal.',
   }),
   company({
     id: 'c-zoox',
@@ -924,7 +925,7 @@ export const seedCompanies: Company[] = [
     focus: 'Autonomous mobility — UX research (rider experience)',
     priority: 3,
     notes:
-      'Dec 12: UX Researcher Intern, Rider Experience Summer 2027 (Bay Area) on Lever — expects Fall 2027–Summer 2028 graduation; May 2027 MSI early, useful for cycle timing.',
+      'Dec 19: Rider UXR Intern Summer 2027 still open; NEW Service Designer + UX Designer Summer 2027 interns on Lever. Grad window often Fall 2027–Summer 2028 — check before applying as May 2027 MSI.',
   }),
   company({
     id: 'c-amazon',
@@ -936,7 +937,7 @@ export const seedCompanies: Company[] = [
     focus: 'UX research internships (non-medtech bridge)',
     priority: 3,
     notes:
-      'Dec 12: UX Researcher Intern Summer 2027 (amazon.jobs 10592767) live — Master’s conferral window Dec 2027–Jun 2028; confirm before applying as May 2027 MSI.',
+      'Dec 19: UX Researcher Intern Summer 2027 (amazon.jobs 10592767) still live — Master’s conferral window Dec 2027–Jun 2028; confirm before applying as May 2027 MSI.',
   }),
   company({
     id: 'c-newell',
@@ -948,7 +949,7 @@ export const seedCompanies: Company[] = [
     focus: 'Consumer products — UX research / human factors internships',
     priority: 3,
     notes:
-      'Dec 12: 2027 UXR Intern (Sandy Springs GA, May–Aug) seeks advanced degree in HF/Cognitive Psych — physical-product usability lab experience; non-CA backup.',
+      'Dec 19: 2027 UXR Intern (Sandy Springs GA) CLOSED — position filled. Watch board for next HF/Cognitive Psych UXR wave.',
   }),
 
 ]
