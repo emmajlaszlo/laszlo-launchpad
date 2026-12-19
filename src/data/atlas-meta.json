@@ -1,5 +1,5 @@
 {
-  "lastAtlasUpdateAt": "2026-08-03T22:16:00.000Z",
-  "updateNotes": "Atlas refresh enabled for weekly Saturday scans — companies.ts stays the source of truth; automation adds/fixes companies each week.",
-  "companiesChecked": 0
+  "lastAtlasUpdateAt": "2026-12-19T09:45:00.000Z",
+  "updateNotes": "Dec 19 weekly atlas: Insulet + Match/Zoox/Esri/Intuitive/Freenome/Ōura/WHOOP/Amgen/Newell/UL notes refreshed; no net-new companies. ~35 boards checked (SR/Ashby/GH/Lever healthy; Workday 429).",
+  "companiesChecked": 35
 }
