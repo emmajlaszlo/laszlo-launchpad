@@ -28,7 +28,7 @@ export const seedCompanies: Company[] = [
     focus: 'CGM — patient & clinician UX research',
     priority: 1,
     notes:
-      'Nov 28: 2027 graduate summer internship still open via YUPRO + Jotform role picker. Early-interest WD post is updates-only. Confirm May 2027 MSI vs Dec 2027+ grad-track wording before applying.',
+      'Dec 26: 2027 graduate summer internship still open via YUPRO + Jotform role picker. Confirm May 2027 MSI vs Dec 2027+ grad-track wording before applying.',
   }),
   company({
     id: 'c-resmed',
@@ -52,7 +52,7 @@ export const seedCompanies: Company[] = [
     focus: 'Omnipod — insulin delivery UX / human factors',
     priority: 1,
     notes:
-      'Dec 19: Product Management Intern Jun–Aug 2027 (REQ-2026-18170, hybrid MA) — customer discovery / feedback synthesis; apply by ~Jan 31 2027. WD often 429 from scanners — open careers URL directly. Still watch for dedicated UXR/HF.',
+      'Dec 26: Product Management Intern Jun–Aug 2027 (REQ-2026-18170) still soft-verified — apply by ~Jan 31 2027. WD often 429 from scanners — open careers URL directly. Still watch for dedicated UXR/HF.',
   }),
   company({
     id: 'c-tandem',
@@ -165,7 +165,7 @@ export const seedCompanies: Company[] = [
     focus: 'Robotic surgery — human factors / UX research',
     priority: 1,
     notes:
-      'Dec 19: LXR Intern + HF Design Engineer + Sr HFE still open via SmartRecruiters; NEW Senior Interaction Designer (da Vinci Multiport, posted ~Dec 18) — strong UX/HF networking into Sunnyvale.',
+      'Dec 26: LXR Intern + HF Design Engineer + Sr HFE still open; both Sr Interaction Designer reqs live (general 744000167266510 + da Vinci Multiport 744000167934799). AI Research Intern is ML-heavy — low UXR fit.',
   }),
   company({
     id: 'c-medtronic',
@@ -201,7 +201,7 @@ export const seedCompanies: Company[] = [
     focus: 'Surgical & cardiovascular MedTech — HF / UX',
     priority: 1,
     notes:
-      'Irvine + Santa Clara robotics. Oct 24: Clinical Eng & HF Intern Robotics R&D (R-099931) closed after Oct 17 deadline — watch campus mirrors for Summer 2027 reopen. careers.jnj.com often bot-blocks.',
+      'Dec 26: Clinical Eng & HF Intern (R-099931) still Simplify Inactive — do not re-log as open. Watch campus mirrors for Summer 2027 reopen. careers.jnj.com often bot-blocks.',
   }),
   company({
     id: 'c-irhythm',
@@ -229,45 +229,49 @@ export const seedCompanies: Company[] = [
     id: 'c-hinge',
     name: 'Hinge Health',
     website: 'https://www.hingehealth.com',
-    careersUrl: 'https://www.hingehealth.com/careers',
+    careersUrl: 'https://jobs.ashbyhq.com/hinge-health',
     locations: ['SF Bay'],
     size: 'growth',
     focus: 'MSK digital care — UX research heavy',
     priority: 1,
-    notes: 'SF. Virtual MSK — excellent UXR target.',
+    notes:
+      'Dec 26: Ashby board. Staff PD still open; Staff PD New Programs + Sr PD Member Exp + Sr PM Consumer CLOSED. NEW Sr PM Developer Experience + Sr Lead Visual Designer.',
   }),
   company({
     id: 'c-omada',
     name: 'Omada Health',
     website: 'https://www.omadahealth.com',
-    careersUrl: 'https://www.omadahealth.com/careers',
+    careersUrl: 'https://job-boards.greenhouse.io/omadahealth',
     locations: ['SF Bay'],
     size: 'growth',
     focus: 'Virtual chronic care — UX research',
     priority: 1,
-    notes: 'SF. Behavioral / chronic care research culture.',
+    notes:
+      'Dec 26: Design Strategist + PD AI Experience CLOSED (GH 404). APM Data Governance still open on Greenhouse.',
   }),
   company({
     id: 'c-included',
     name: 'Included Health',
     website: 'https://includedhealth.com',
-    careersUrl: 'https://includedhealth.com/careers',
+    careersUrl: 'https://jobs.lever.co/includedhealth',
     locations: ['SF Bay'],
     size: 'growth',
     focus: 'Virtual care navigation — UX / product',
     priority: 2,
-    notes: 'SF. Member experience research and product roles.',
+    notes:
+      'Dec 26: Careers board is Lever (jobs.lever.co/includedhealth). No UXR/HF/design-research hits this week — mostly clinical/ops; keep watching.',
   }),
   company({
     id: 'c-abridge',
     name: 'Abridge',
     website: 'https://www.abridge.com',
-    careersUrl: 'https://www.abridge.com/careers',
+    careersUrl: 'https://jobs.ashbyhq.com/abridge',
     locations: ['Remote CA', 'SF Bay'],
     size: 'startup',
     focus: 'Clinical AI documentation — product / UX',
     priority: 1,
-    notes: 'Fast-growing clinical AI; watch CA/remote UXR and PM roles.',
+    notes:
+      'Dec 26: Ashby board. Research Scientist Intern (NYC) live — AI research, not classic UXR. No UXR/HF titles; keep watching SF product/research.',
   }),
   company({
     id: 'c-ambience',
@@ -357,7 +361,7 @@ export const seedCompanies: Company[] = [
     focus: 'Surgical robotics — HF / UX',
     priority: 1,
     notes:
-      'Dec 5: Ashby board live — UX Designer (SSF) owns surgeon iPad robot UI + user research (first designer). Strong medtech UX/HF-adjacent startup signal.',
+      'Dec 26: UX Designer (SSF) still open on Ashby — surgeon iPad robot UI + user research (first designer). Strong medtech UX/HF-adjacent startup signal.',
   }),
   company({
     id: 'c-mira',
@@ -661,7 +665,7 @@ export const seedCompanies: Company[] = [
     focus: 'Mental health marketplace — UX research',
     priority: 2,
     notes:
-      'Ashby. Nov 7: Sr UXR Patient closed; Sr Product Designer still open. Watch for research reopen — solid digital mental-health option.',
+      'Dec 26: Ashby — NEW Sr Product Designer Provider Experience + Senior Product Designer Patient Matching (remote). No UXR titles; watch for research reopen.',
   }),
   company({
     id: 'c-tesla',
@@ -684,7 +688,7 @@ export const seedCompanies: Company[] = [
     focus: 'Wearable health — UXR / human factors research',
     priority: 1,
     notes:
-      'SF hybrid Greenhouse. Dec 19: Sr HF Anthropometry + Hardware Interaction Designer CLOSED (GH 404). Staff PD / Sr PM Women’s Health and other product roles still appear — watch next HF wave.',
+      'Dec 26: Sr HF Anthropometry + Hardware Interaction Designer remain CLOSED. Staff Product Designer still open on Greenhouse — watch next HF wave.',
   }),
   company({
     id: 'c-quidelortho',
@@ -708,7 +712,7 @@ export const seedCompanies: Company[] = [
     focus: 'UX research internships / full-time UXR (non-medtech bridge)',
     priority: 3,
     notes:
-      'Nov 21: PhD UXR Intern Summer 2027 still live (apply by Feb 26 2027; CA sites incl. MV/SF/SD/LA). MS 2027 cycle still closed — watch next MS wave.',
+      'Dec 26: PhD UXR Intern Summer 2027 still live. MS 2027 cycle still closed — watch next MS wave.',
   }),
   company({
     id: 'c-servicenow',
@@ -720,7 +724,7 @@ export const seedCompanies: Company[] = [
     focus: 'Enterprise software — UX research / experience design internships',
     priority: 2,
     notes:
-      'Nov 28: UXR Intern 744000157919529 + Associate PD Intern + Inbound PM Masters + Sr Inbound/Outbound MBA PM interns still live (SD). UXR still May 2028+ wording — confirm eligibility. Prefer SmartRecruiters API.',
+      'Dec 26: UXR Intern + Associate PD Intern + Inbound PM Masters still live via SmartRecruiters. Confirm grad-date eligibility before applying.',
   }),
   company({
     id: 'c-prenuvo',
@@ -744,7 +748,7 @@ export const seedCompanies: Company[] = [
     focus: 'Robotic endoscopy — clinical development / HF-adjacent',
     priority: 2,
     notes:
-      'Burlingame Triton Robotics. Dec 5: Clinical Development Engineering Co-op (Jan–Jun 2027) live — user/clinical evaluations with HF-adjacent work; spring timing conflicts with MSI unless leave arranged.',
+      'Dec 26: Clinical Development + Robotics PD + Robotics PM co-ops still open on Greenhouse (verify by job id; keyword search can miss). Spring timing may conflict with MSI.',
   }),
   company({
     id: 'c-blueshield',
@@ -780,7 +784,7 @@ export const seedCompanies: Company[] = [
     focus: 'User research / product design early career (non-medtech bridge)',
     priority: 3,
     notes:
-      'Nov 21: UXR Intern still closed. Product Design Intern + APM Intern + Staff Design Researcher (8318555, retitled) still live on Greenhouse.',
+      'Dec 26: APM Intern CLOSED (GH 404). Staff Design Researcher 8318555 still open. UXR Intern still closed.',
   }),
   company({
     id: 'c-insomniac',
@@ -840,7 +844,7 @@ export const seedCompanies: Company[] = [
     focus: 'Ophthalmic surgical systems — human factors / UX',
     priority: 1,
     notes:
-      'Lake Forest / Fort Worth R&D. Dec 12: Summer 2027 HF & UX Intern R-2026-51135 closed ~Dec 3 (aggregator confirmed); WD CXS 303 from this host. Watch alcon.com/careers/early-careers for next intern wave.',
+      'Dec 26: Summer 2027 HF & UX Intern R-2026-51135 still postingAvailable:false (aggregators may still mirror — ignore). WD CXS 429 Cloudflare. Watch early-careers for next intern wave.',
   }),
   company({
     id: 'c-ul-solutions',
@@ -865,7 +869,7 @@ export const seedCompanies: Company[] = [
     focus: 'UX research internships (non-medtech bridge)',
     priority: 3,
     notes:
-      'Dec 12: Quant UXR Intern Summer 2027 still live on metacareers (PhD-in-progress) — MSI not eligible; track for big-tech UXR cycle timing.',
+      'Dec 26: Quant UXR Intern Summer 2027 still live on metacareers (PhD-in-progress) — MSI not eligible; track for big-tech UXR cycle timing.',
   }),
   company({
     id: 'c-finni',
@@ -877,7 +881,7 @@ export const seedCompanies: Company[] = [
     focus: 'Pediatric / clinic ops healthtech — UX research',
     priority: 2,
     notes:
-      'Dec 12: Senior UX Researcher (first research hire, SF hybrid) still live on Ashby — senior leveling but strong digital-health UXR networking target for 2027.',
+      'Dec 26: Senior UX Researcher (first research hire, SF hybrid) still live on Ashby — senior leveling but strong digital-health UXR networking target for 2027.',
   }),
   company({
     id: 'c-esri',
@@ -889,7 +893,7 @@ export const seedCompanies: Company[] = [
     focus: 'GIS software — UX research internships (non-medtech bridge)',
     priority: 3,
     notes:
-      'Dec 19: UXR + UX Design + Product Design Summer 2027 internships still open on studentprogram Greenhouse — UXR apps through Dec 31 2026 5pm PST (urgent).',
+      'Dec 26: UXR + UX Design + Product Design Summer 2027 still open — UXR apps through Dec 31 2026 5pm PST (URGENT, ~5 days left).',
   }),
   company({
     id: 'c-matchgroup',
@@ -901,7 +905,7 @@ export const seedCompanies: Company[] = [
     focus: 'Consumer social — UX research internships',
     priority: 2,
     notes:
-      'Dec 19: Tinder UXR Intern (Jun–Aug 2027, hybrid LA) still open — Master’s in progress OR recent graduate (best May 2027 MSI fit). NEW Product Design Intern LA also live on Lever.',
+      'Dec 26: Tinder UXR Intern + Product Design Intern LA still open (best May 2027 MSI fit). NEW Lead UX Researcher Growth (NY) — networking only.',
   }),
   company({
     id: 'c-abbvie',
@@ -913,7 +917,7 @@ export const seedCompanies: Company[] = [
     focus: 'Drug delivery / combination products — human factors CoE',
     priority: 2,
     notes:
-      'Dec 19: 2027 HF Center of Excellence Intern (North Chicago hybrid) still on SmartRecruiters — Master’s HF; expected grad Dec 2027–Jun 2028; May 2027 MSI likely ineligible but strong med-device HF signal.',
+      'Dec 26: 2027 HF Center of Excellence Intern still open — Master’s HF; expected grad Dec 2027–Jun 2028; May 2027 MSI likely ineligible but strong med-device HF signal.',
   }),
   company({
     id: 'c-zoox',
@@ -925,7 +929,7 @@ export const seedCompanies: Company[] = [
     focus: 'Autonomous mobility — UX research (rider experience)',
     priority: 3,
     notes:
-      'Dec 19: Rider UXR Intern Summer 2027 still open; NEW Service Designer + UX Designer Summer 2027 interns on Lever. Grad window often Fall 2027–Summer 2028 — check before applying as May 2027 MSI.',
+      'Dec 26: Rider UXR + Service Designer + UX Designer Summer 2027 interns still open; NEW Industrial Design Intern 2027. Check grad-date window before applying as May 2027 MSI.',
   }),
   company({
     id: 'c-amazon',
@@ -937,7 +941,7 @@ export const seedCompanies: Company[] = [
     focus: 'UX research internships (non-medtech bridge)',
     priority: 3,
     notes:
-      'Dec 19: UX Researcher Intern Summer 2027 (amazon.jobs 10592767) still live — Master’s conferral window Dec 2027–Jun 2028; confirm before applying as May 2027 MSI.',
+      'Dec 26: UX Researcher Intern Summer 2027 (10592767) still live — Master’s conferral window often Dec 2027–Jun 2028; confirm before applying as May 2027 MSI.',
   }),
   company({
     id: 'c-newell',
