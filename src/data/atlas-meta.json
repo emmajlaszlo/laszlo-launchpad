@@ -1,5 +1,5 @@
 {
-  "lastAtlasUpdateAt": "2026-08-03T22:16:00.000Z",
-  "updateNotes": "Atlas refresh enabled for weekly Saturday scans — companies.ts stays the source of truth; automation adds/fixes companies each week.",
-  "companiesChecked": 0
+  "lastAtlasUpdateAt": "2027-01-02T09:40:00.000Z",
+  "updateNotes": "Jan 2 weekly atlas: notes refreshed for ResMed, Insulet, Omada, WHOOP, Rula, Oura, Neptune, Esri, Match Group, Intuitive, Hinge, Abridge, Zoox, Dexcom. No net-new companies. ~45 boards checked (SR/Ashby/GH/Lever healthy; Workday intermittent 429).",
+  "companiesChecked": 45
 }
