@@ -1,5 +1,5 @@
 {
-  "lastAtlasUpdateAt": "2026-12-26T09:30:00.000Z",
-  "updateNotes": "Dec 26 weekly atlas: Included Health careersUrl → Lever; notes refreshed for Match/Esri/Intuitive/Zoox/Omada/Coinbase/Hinge/Rula/Alcon/Finni/Andromeda/Neptune/Dexcom/ServiceNow/AbbVie. No net-new companies. ~40 boards checked (SR/Ashby/GH/Lever healthy; Workday 429 Cloudflare).",
-  "companiesChecked": 40
+  "lastAtlasUpdateAt": "2027-01-02T09:40:00.000Z",
+  "updateNotes": "Jan 2 weekly atlas: notes refreshed for ResMed, Insulet, Omada, WHOOP, Rula, Oura, Neptune, Esri, Match Group, Intuitive, Hinge, Abridge, Zoox, Dexcom. No net-new companies. ~45 boards checked (SR/Ashby/GH/Lever healthy; Workday intermittent 429).",
+  "companiesChecked": 45
 }
